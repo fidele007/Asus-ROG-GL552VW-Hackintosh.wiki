@@ -1,6 +1,6 @@
 ## Contents
 * [[Home]]
-* [[Asus ROG GL552VW Specs]]
+* [[Resources]]
 * Mojave
   * [[Install macOS Moajve]]
   * [[macOS Mojave Post Installation]]
@@ -9,4 +9,3 @@
   * [[Audio and Internal Mic]]
   * [[TouchPad with VoodooI2C]]
   * [[Wi Fi and Bluetooth with BCM94352Z]]
-* [[Resources]]
