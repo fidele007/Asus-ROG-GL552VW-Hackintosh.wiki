@@ -1,0 +1,96 @@
+HDMI did not work out of the box for me after installing Mojave. I needed to include the following kext patches to get it working: (I don't have a chance to test HDMI audio)
+
+```plist
+<dict>
+  <key>Comment</key>
+  <string>Brumbaer's GDP Patch 1</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  RURJRAA=
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleGraphicsDevicePolicy</string>
+  <key>Replace</key>
+  <data>
+  RURJSQA=
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>Brumbaer's GDP Patch 2</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  dW5sb2FkAA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleGraphicsDevicePolicy</string>
+  <key>Replace</key>
+  <data>
+  dW5sb2FlAA==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>Brumbaer's GDP Patch 3</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  RGVmYXVsdAA=
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleGraphicsDevicePolicy</string>
+  <key>Replace</key>
+  <data>
+  bm9uZQAAAAA=
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>Brumbaer's GDP Patch 4</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  Q29uZmlnTWFwAA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleGraphicsDevicePolicy</string>
+  <key>Replace</key>
+  <data>
+  Q29uZmlnTWFxAA==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>Brumbaer's GDP Patch 5</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  RmVhdHVyZUNvbnRyb2wA
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleGraphicsDevicePolicy</string>
+  <key>Replace</key>
+  <data>
+  RmVhdHVyZUNvbnRyb20A
+  </data>
+</dict>
+```
+
+However, this is not completely reliable as sometimes I need to unplug/re-plug the cable to get it working. *Feel free to let me know if you have a better solution.*
