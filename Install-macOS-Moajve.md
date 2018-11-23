@@ -86,7 +86,7 @@ All the kernel and kext patches come with explanatory comments.
 
 ### SMBIOS
 
-Choose a Mac model that's most compatible with your version of macOS. I use `iMac17,1`. Use [Clover Configuration](https://mackie100projects.altervista.org/download-clover-configurator/) for easy configuration of your SMBIOS.
+Choose a Mac model that's most compatible with your version of macOS. I use `iMac17,1`. Use [Clover Configurator](https://mackie100projects.altervista.org/download-clover-configurator/) for easy configuration of your SMBIOS.
 
 ## BIOS Settings
 
