@@ -337,6 +337,8 @@ Choose a Mac model that's most compatible with your version of macOS. I use `iMa
 
 ---
 
-Will all these in place, you should be able to boot into the installer and install your macOS. Keep in mind that in Mojave, Apple has removed the possibility to install to a HFS partition and force install to an APFS partition instead.
+Will all these configurations in place, you should be able to boot into the installer and install your macOS. To avoid USB problem, plug the bootable USB into the USB 2.0 port, which is on the right side of the laptop, instead of the USB 3.0 ports.
+
+Also, keep in mind that in Mojave, Apple has removed the possibility to install to a HFS partition and force install to an APFS partition instead.
 
 **Rant:** APFS is **shitty** because so far it's not fully documented, so if you have any problem, which Hackintoshers are prone to have regularly after each OS update, and the superficial Disk Utility's first aid does not help, well you're fucked because you cannot rely on other more powerful third-party disk repair tools like `DiskWarrior` which currently does not support APFS repair thanks to Apple. I personally ran into this problem where after a system update, my file structure somehow gets corrupted and Disk Utility couldn't do shit. So, the takeaway from this is to prepare yourself for the consequences when you decide to do any system update on your Hackintosh. End rant.
