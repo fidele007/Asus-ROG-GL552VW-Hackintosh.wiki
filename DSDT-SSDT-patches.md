@@ -129,9 +129,9 @@ into Method label _Q0F replace_content begin
 end;
 ```
 
-### Disable discrete graphics card
+### Disabling discrete graphics card
 
-It's a good idea to disable the NVIDIA discrete graphics card since it is not working anyway. RehabMan wrote a [good guide](https://www.tonymacx86.com/threads/guide-disabling-discrete-graphics-in-dual-gpu-laptops.163772/) on how disabling the discrete graphics works, but unfortunately it does not apply to this laptop. Instead, follow [this guide](https://www.insanelymac.com/forum/topic/295584-disabling-nvidia-optimus-card-on-all-laptops/) to disable it.
+It's a good idea to disable the NVIDIA discrete graphics card since it is not working anyway. Besides, it can improve your battery life and get better power management. RehabMan wrote a [good guide](https://www.tonymacx86.com/threads/guide-disabling-discrete-graphics-in-dual-gpu-laptops.163772/) on how disabling the discrete graphics works, but unfortunately it does not apply to this laptop. Instead, follow [this guide](https://www.insanelymac.com/forum/topic/295584-disabling-nvidia-optimus-card-on-all-laptops/) to disable it.
 
 ## SSDTs
 
