@@ -1,7 +1,7 @@
 ## Contents
 * [[Home]]
 * [[Resources]]
-* Mojave
+* [Mojave](https://github.com/fidele007/Asus-ROG-GL552VW-Hackintosh/tree/mojave)
   * [[Install macOS Moajve]]
   * [[macOS Mojave Post Installation]]
   * [[DSDT SSDT patches]]
