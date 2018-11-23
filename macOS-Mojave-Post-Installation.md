@@ -9,6 +9,8 @@ Now that you've gotten macOS installed, you might also need to get various stuff
 
 ## Other stuff
 
+[ACPIBatteryManager.kext](https://bitbucket.org/RehabMan/os-x-acpi-battery-driver/downloads/) is needed for battery status.
+
 TRIM does not work well with APFS; there has been reports that it will make your APFS slower (longer boot time, etc.), so you should disable it:
 
 * Disable or remove all TRIM patches
