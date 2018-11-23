@@ -5,7 +5,17 @@
 
 ## Write Mojave installer to USB
 
-* Format the USB as a GTP partition with Disk Utility
+* Format the USB as a GTP partition with Disk Utility or with:
+
+```bash
+# repartition /dev/disk1 GPT, one partition
+# EFI will be created automatically
+# second partition, "install_osx", HFS+J, remainder
+diskutil partitionDisk /dev/disk1 1 GPT HFS+J "install_osx" R
+```
+
+where `/dev/disk1` is your USB disk. Check which one is yours with `diskutil list`
+
 * Copy the installer files:
 
 ```bash
