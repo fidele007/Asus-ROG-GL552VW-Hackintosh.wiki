@@ -137,7 +137,7 @@ It's a good idea to disable the NVIDIA discrete graphics card since it is not wo
 
 * `SSDT-PNLF.aml` for brightness patch thanks to [Rehabman's guide](https://www.tonymacx86.com/threads/guide-patching-dsdt-ssdt-for-laptop-backlight-control.152659/)
 * `SSDT-USB.aml` for USB port patch thanks to [Rehabman's guide](https://www.tonymacx86.com/threads/guide-creating-a-custom-ssdt-for-usbinjectall-kext.211311/)
-* ~~`SSDT-CX20752.aml`~~ has been removed since I could not get the internal microphone to work with this patch. Instead, I got it working by manually modifying the `Info.plist` file in `CodecCommander.kext` to include the custom commands (see below).
+* ~~`SSDT-CX20752.aml`~~ has been removed since I could not get the internal microphone to work with this patch. Instead, I got it working by manually modifying the `Info.plist` file in `CodecCommander.kext` to include the custom commands.
 
 ---
 
