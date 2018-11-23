@@ -1,0 +1,3 @@
+* [IORegistryExplorer.app](https://github.com/toleda/audio_ALCInjection/raw/master/IORegistryExplorer_v2.1.zip): utility for browsing IO registory of your machine
+* [Clover Configurator](https://mackie100projects.altervista.org/download-clover-configurator/): mount EFI partition, edit Clover config.plist and generate SMBIOS among other things
+* [MaciASL](https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads/): tool for editing and compiling ACPI files (DDST and SSDT)
