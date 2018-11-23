@@ -337,7 +337,7 @@ Choose a Mac model that's most compatible with your version of macOS. I use `iMa
 
 ---
 
-Will all these configurations in place, you should be able to boot into the installer and install your macOS. To avoid USB problem, plug the bootable USB into the USB 2.0 port, which is on the right side of the laptop, instead of the USB 3.0 ports.
+Will all these configurations in place, you should be able to boot into the installer and install your macOS. To avoid USB problems, plug the bootable USB into the USB 2.0 port, which is on the right side of the laptop, instead of the USB 3.0 ports.
 
 Also, keep in mind that in Mojave, Apple has removed the possibility to install to a HFS partition and force install to an APFS partition instead.
 
