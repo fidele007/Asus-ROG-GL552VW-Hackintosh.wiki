@@ -69,7 +69,7 @@ All the above kexts are to be put in `CLOVER/kexts/Other`. Do not put them in an
 * SATA-300-series-unsupported.kext
 * SATA-RAID-unsupported.kext
 
-All the necessary kexts are included in my Clover folder.
+You can find all these kexts [here](https://github.com/fidele007/Asus-ROG-GL552VW-Hackintosh/tree/mojave/CLOVER/kexts/Other)
 
 ## Clover Config.plist for Mojave installation
 
@@ -90,9 +90,239 @@ Some details for the `config` file:
   * 8 - AddExecutableWhitelist - ensures that processes in the whitelist are patched
   * 32 - ReplaceBoardID - replaces board-id used by AppleGVA by a different board-id
 
-### Patches
+### Kernel patches
 
-All the kernel and kext patches come with explanatory comments.
+The kernel patches I use:
+
+```plist
+<dict>
+    <key>Comment</key>
+    <string>MSR 0xE2 _xcpm_idle instant reboot(c) Pike R. Alpha</string>
+    <key>Disabled</key>
+    <false/>
+    <key>Find</key>
+    <data>
+    ILniAAAADzA=
+    </data>
+    <key>Replace</key>
+    <data>
+    ILniAAAAkJA=
+    </data>
+</dict>
+<dict>
+    <key>Comment</key>
+    <string>Disable panic kext logging on 10.13 release kernel (credit vit9696)</string>
+    <key>Disabled</key>
+    <false/>
+    <key>Find</key>
+    <data>
+    igKEwHRE
+    </data>
+    <key>MatchOS</key>
+    <string>10.13.x</string>
+    <key>Replace</key>
+    <data>
+    igKEwOtE
+    </data>
+</dict>
+<dict>
+    <key>Comment</key>
+    <string>Disable panic kext logging on 10.14 release kernel (credit vit9696)</string>
+    <key>Disabled</key>
+    <false/>
+    <key>Find</key>
+    <data>
+    igKEwHRC
+    </data>
+    <key>MatchOS</key>
+    <string>10.14.x</string>
+    <key>Replace</key>
+    <data>
+    igKEwOtC
+    </data>
+</dict>
+```
+
+### Kext patches
+
+The kext patches I use:
+
+```plist
+<dict>
+  <key>Comment</key>
+  <string>change 15 port limit to 30</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g72M/v//EA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleUSBXHCIPCI</string>
+  <key>Replace</key>
+  <data>
+  g72M/v//Hw==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>change 15 port limit to 26 in XHCI kext</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g710////EA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>MatchOS</key>
+  <string>10.12.x</string>
+  <key>Name</key>
+  <string>AppleUSBXHCIPCI</string>
+  <key>Replace</key>
+  <data>
+  g710////Gw==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>change 15 port limit to 26 in XHCI kext</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g32MEA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>MatchOS</key>
+  <string>10.13.0,10.13.1,10.13.2,10.13.3</string>
+  <key>Name</key>
+  <string>AppleUSBXHCIPCI</string>
+  <key>Replace</key>
+  <data>
+  g32MGw==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>disable port limit in XHCI kext (credit PMHeart)</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g32UDw+DlwQAAA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>MatchOS</key>
+  <string>10.13.4,10.13.5</string>
+  <key>Name</key>
+  <string>AppleUSBXHCI</string>
+  <key>Replace</key>
+  <data>
+  g32UD5CQkJCQkA==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>change 15 port limit to 26 in XHCI kext (credit FredWst)</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g32UDw+DlwQ=
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>MatchOS</key>
+  <string>10.13.4,10.13.5</string>
+  <key>Name</key>
+  <string>AppleUSBXHCI</string>
+  <key>Replace</key>
+  <data>
+  g32UGg+DlwQ=
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>disable port limit in XHCI kext (credit RehabMan, based prior PMHeart patch)</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g32IDw+DpwQAAA==
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>MatchOS</key>
+  <string>10.13.6</string>
+  <key>Name</key>
+  <string>AppleUSBXHCI</string>
+  <key>Replace</key>
+  <data>
+  g32ID5CQkJCQkA==
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>disable port limit in XHCI kext (credit PMHeart)</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  g/sPD4MDBQAA
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>MatchOS</key>
+  <string>10.14.x</string>
+  <key>Name</key>
+  <string>AppleUSBXHCI</string>
+  <key>Replace</key>
+  <data>
+  g/sPkJCQkJCQ
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>Enable TRIM for SSD</string>
+  <key>Disabled</key>
+  <true/>
+  <key>Find</key>
+  <data>
+  AEFQUExFIFNTRAA=
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>IOAHCIBlockStorage</string>
+  <key>Replace</key>
+  <data>
+  AAAAAAAAAAAAAAA=
+  </data>
+</dict>
+<dict>
+  <key>Comment</key>
+  <string>Skylake APIC fix, discovered by Pike R. Alpha</string>
+  <key>Disabled</key>
+  <false/>
+  <key>Find</key>
+  <data>
+  wegQD7bw
+  </data>
+  <key>InfoPlistPatch</key>
+  <false/>
+  <key>Name</key>
+  <string>AppleAPIC</string>
+  <key>Replace</key>
+  <data>
+  vhcAAACQ
+  </data>
+</dict>
+```
 
 ### SMBIOS
 
