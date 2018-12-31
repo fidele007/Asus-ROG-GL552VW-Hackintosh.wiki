@@ -4,14 +4,14 @@ In order to create the patch, first we need to know what ports to enable, and we
 
 With IORegistryExplorer, search for `XHC` to see all the unlocked ports. Plug and unplug devices into the USB ports to see which port correspond to which on your computer. As for the ASUS ROG GL552VW, I've detected the following ports:
 
-* HS01: USB2 device on a USB3 port (left side - #1 from the USB-C port)
-* HS02: USB-C Port
-* HS04: USB 2.0 UVC HD Webcam
-* HS05: USB2 device on a USB3 port
-* HS06: USB2/USB3 device on a USB2 port (right side)
-* HS09: Bluetooth
-* SS01: USB3 port (left side - #1 from the USB-C port)
-* SS05: USB3 port (left side - #2 from the USB-C port)
+* HS01: USB2 device on a USB3 port (left side - #1 from the USB-C port), port <01 00 00 00>
+* HS02: USB-C Port, port <02 00 00 00>
+* HS04: USB 2.0 UVC HD Webcam, port <04 00 00 00>
+* HS05: USB2 device on a USB3 port, port <05 00 00 00>
+* HS06: USB2/USB3 device on a USB2 port (right side), port <06 00 00 00>
+* HS09: Bluetooth, port <09 00 00 00>
+* SS01: USB3 port (left side - #1 from the USB-C port), port <11 00 00 00>
+* SS05: USB3 port (left side - #2 from the USB-C port), port <15 00 00 00>
 
 Now that we've identified all the ports to keep, we can start creating our SSDT patch. The patch template can be found [here](https://github.com/RehabMan/OS-X-USB-Inject-All/raw/master/SSDT-UIAC-ALL.dsl):
 
