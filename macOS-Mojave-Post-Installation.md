@@ -2,6 +2,7 @@ Now that you've gotten macOS installed, you might also need to get various stuff
 
 * DSDT/SSDT patches
 * Native Power Management (Proper sleep/wake)
+* Creating a Custom SSDT for USB Ports
 * HDMI video
 * Audio and Internal Mic
 * TouchPad with VoodooI2C
