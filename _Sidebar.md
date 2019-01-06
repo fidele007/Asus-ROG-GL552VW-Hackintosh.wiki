@@ -11,4 +11,4 @@
   * [[Audio and Internal Mic]]
   * [[TouchPad with VoodooI2C]]
   * [[Wi Fi and Bluetooth with BCM94352Z]]
-
+* [[Dual-Booting Hackintosh with other Operating Systems]]
