@@ -6,7 +6,7 @@
   * [[macOS Mojave Post Installation]]
   * [[DSDT SSDT patches]]
   * [[Creating a Custom SSDT for USB Ports]]
-  * [[HDMI Video \& Audio]]
+  * [[HDMI Video and Audio]]
   * [[Native power management (Proper sleep wake)]]
   * [[Audio and Internal Mic]]
   * [[TouchPad with VoodooI2C]]
