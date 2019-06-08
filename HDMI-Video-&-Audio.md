@@ -1,4 +1,6 @@
-HDMI did not work out of the box for me after installing Mojave. I needed to include the following kext patches to get it working: (I don't have a chance to test HDMI audio)
+## Video
+
+HDMI did not work out of the box for me after installing Mojave. I needed to include the following kext patches to get it working:
 
 ```plist
 <dict>
@@ -94,3 +96,25 @@ HDMI did not work out of the box for me after installing Mojave. I needed to inc
 ```
 
 However, this is not completely reliable as sometimes I need to unplug/re-plug the cable to get it working. *Feel free to let me know if you have a better solution.*
+
+## Audio
+
+Follow [RehabMan's guide](https://www.tonymacx86.com/threads/guide-intel-igpu-hdmi-dp-audio-all-sandy-bridge-kaby-lake-and-likely-later.189495/) to enable HDMI audio. For my laptop, I need to add two Device properties in Clover:
+
+```
+<key>Devices</key>
+<dict>
+  <key>Properties</key>
+  <dict>
+    <key>PciRoot(0x0)/Pci(0x2,0x0)</key>
+    <dict>
+      ...
+      <key>framebuffer-con2-enable</key>
+      <integer>1</integer>
+      <key>framebuffer-con2-type</key>
+      <data>AAgAAA==</data>
+    </dict>
+  </dict>
+...
+</dict>
+```
