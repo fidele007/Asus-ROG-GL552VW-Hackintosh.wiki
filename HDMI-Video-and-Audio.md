@@ -119,4 +119,4 @@ Follow [RehabMan's guide](https://www.tonymacx86.com/threads/guide-intel-igpu-hd
 </dict>
 ```
 
-Finally, install `FakePCIID_Intel_HDMI_Audio.kext` which can be downloaded from [here](https://bitbucket.org/RehabMan/os-x-fake-pci-id/downloads/) *(I went through several reboot trials and errors before installing this kext since it is said to be optional in the guide)*.
+Finally, install `FakePCIID.kext` and `FakePCIID_Intel_HDMI_Audio.kext` which can be downloaded from [here](https://bitbucket.org/RehabMan/os-x-fake-pci-id/downloads/) *(I went through several reboot trials and errors before installing this kext since it is said to be only for Haswell in the guide)*.
