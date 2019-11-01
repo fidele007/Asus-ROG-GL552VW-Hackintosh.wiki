@@ -78,9 +78,11 @@ Scope (_SB.PCI0.I2C1)
 
 Finally, I check the `_CRS` method and change the return value from `Return (ConcatenateResTemplate (SBFB, SBFI))` to `Return (ConcatenateResTemplate (SBFB, SBFG))` since I've already deleted the `SBFI` name and replace it with `SBFG`.
 
-I save my patched DSDT to `/CLOVER/ACPI/patched` and install the [VoodooI2C kexts](https://github.com/alexandred/VoodooI2C/releases) for my ELAN touchpad:
+I save my patched DSDT to `/CLOVER/ACPI/patched` and install the [VoodooI2C kexts](https://github.com/alexandred/VoodooI2C/releases) for my ELAN touchpad to `CLOVER/kexts/Other`:
 
 * VoodooI2C.kext
 * VoodooI2CELAN.kext
 
-I restart my machine to confirm that the touchpad is working correctly. I can even turn it off when an external mouse is connected. Cool!
+I restart my machine to confirm that the touchpad is working correctly. If it doesn't, check to make sure that Clover is properly injecting the kexts by setting `InjectKexts` to `Yes`.
+
+I can even turn it off when an external mouse is connected. Cool!
