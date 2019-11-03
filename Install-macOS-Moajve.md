@@ -94,7 +94,7 @@ Some details for the `config` file:
 
 The kernel patches I use:
 
-```plist
+```xml
 <dict>
     <key>Comment</key>
     <string>MSR 0xE2 _xcpm_idle instant reboot(c) Pike R. Alpha</string>
@@ -147,7 +147,7 @@ The kernel patches I use:
 
 The kext patches I use:
 
-```plist
+```xml
 <dict>
   <key>Comment</key>
   <string>change 15 port limit to 30</string>
