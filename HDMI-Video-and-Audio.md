@@ -1,8 +1,16 @@
 ## Video
 
-HDMI did not work out of the box for me after installing Mojave. I needed to include the following kext patches to get it working:
+HDMI did not work out of the box for me after installing Mojave.
 
-```plist
+**UPDATE:** An update to [WhateverGreen.kext](https://github.com/acidanthera/WhateverGreen) makes this easier with a boot argument: `agdpmod=pikera`. Unfortunately, this does not resolve the occasional black screen issue on my main screen when HDMI is plugged in.
+
+---
+
+**Old method:**
+
+Include the following kext patches:
+
+```xml
 <dict>
   <key>Comment</key>
   <string>Brumbaer's GDP Patch 1</string>
