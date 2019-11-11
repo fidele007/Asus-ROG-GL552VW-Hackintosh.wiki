@@ -2,7 +2,7 @@
 
 HDMI did not work out of the box for me after installing Mojave.
 
-**UPDATE:** An update to [WhateverGreen.kext](https://github.com/acidanthera/WhateverGreen) makes this easier with a boot argument: `agdpmod=pikera`. Unfortunately, this does not resolve the occasional black screen issue on my main screen when HDMI is plugged in.
+**UPDATE:** An update to [WhateverGreen.kext](https://github.com/acidanthera/WhateverGreen) makes this easier with a boot argument: `agdpmod=pikera`. Unfortunately, this does not resolve the occasional boot black screen issue on my main screen when HDMI is plugged in.
 
 ---
 
