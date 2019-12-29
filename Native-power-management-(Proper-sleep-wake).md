@@ -19,7 +19,7 @@ sudo pmset -a autopoweroff 0
 
 Enable `PluginType` in `config.plist`
 
-```plist
+```xml
 <key>SSDT</key>
 <dict>
   <key>DropOem</key>
