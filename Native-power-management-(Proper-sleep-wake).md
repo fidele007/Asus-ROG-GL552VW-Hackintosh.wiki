@@ -49,3 +49,5 @@ Finally, you can check if power management is working correctly by:
 * Checking visually with [Intel® Power Gadget](https://software.intel.com/en-us/articles/intel-power-gadget-20)
 * Verify with IORegistryExplorer that `X86PlatformPlugin` is loading under the CPU0 node
 * Using `AppleIntelInfo.kext` to check that CPU and IGPU P-States are correctly generated ([Reference](https://www.tonymacx86.com/threads/macos-native-cpu-igpu-power-management.222982/))
+
+**Additional note:** I also noticed that sleep/week only works properly if the optimus NVIDIA is completely disabled. You can verify this in the System Report - Hardware - Graphics/Displays.
