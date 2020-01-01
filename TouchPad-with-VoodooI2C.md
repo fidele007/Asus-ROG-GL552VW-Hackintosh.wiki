@@ -2,9 +2,18 @@ Since the ASUS ROG GL552VW's touchpad is an I2C device, RehabMan's VoodooPS2Cont
 
 According to the guide, you need to apply three pre-made patches under *_VoodooI2C-Patches* to your DSDT using [MaciASL](https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads/):
 
-* \[Windows\] Windows 10 Patch
+* \[Windows\] Windows 10 Patch _(optional. apply only if you have not done a Windows patch.)_
 * \[Controllers\] I2C Controllers \[SKL\]
 * \[GPIO\] GPIO Controller Enable \[SKL+\]
+
+My Windows patch looks likes this :
+
+```asl
+If(LOr(_OSI("Darwin"),_OSI("Windows 2012")))
+{
+    Store (0x07DC, OSYS)
+}
+```
 
 Unfortunately, that is not enough because you also need to manually do [GPIO pinning](https://voodooi2c.github.io/#GPIO%20Pinning/GPIO%20Pinning).
 
