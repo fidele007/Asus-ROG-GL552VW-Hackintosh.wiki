@@ -16,6 +16,10 @@ Common patches:
 * \[usb\] USB3_PRW 0x6D Skylake (instant wake)
 * \[sys\] Skylake LPC
 
+**Note :** With BIOS v304, applying `[sys] Skylake LPC` causes compilation errors due to a duplicated method name in `_SB.PCI0.LPCB`. Removing it should resolve the errors.
+
+---
+
 Specific patches which are needed for [AsusNBFnKeys](https://osxlatitude.com/forums/topic/1968-fn-hotkey-and-als-sensor-driver-for-asus-notebooks/) kext
 
 * Keyboard Backlight (patch updated with credits to [baobaoit](https://github.com/baobaoit)):
