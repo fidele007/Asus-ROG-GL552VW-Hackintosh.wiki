@@ -1,5 +1,7 @@
 Since the ASUS ROG GL552VW's touchpad is an I2C device, RehabMan's VoodooPS2Controller won't work. You're going to need VoodooI2C, and this section will cover [the guide](https://voodooi2c.github.io/#Installation/Installation) and how I got it to work for this machine.
 
+The kexts are available for download [here](https://github.com/alexandred/VoodooI2C/releases).
+
 According to the guide, you need to apply three pre-made patches under *_VoodooI2C-Patches* to your DSDT using [MaciASL](https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads/):
 
 * \[Windows\] Windows 10 Patch _(optional. apply only if you have not done a Windows patch.)_
@@ -23,7 +25,7 @@ However, that is not enough because you also need to manually do [GPIO pinning](
 
 First, I looked for the BIOS name of the touchpad in Windows Device Manager where my touchpad is working correctly, and it is `\_SB.PCI0.I2C1.ETPD`.
 
-Next, I need to get the **hexadcimal APIC pin number** of the touchpad. To to that, I use IORegistryExplorer, search for `I2C1` (from the BIOS name) and check the `IOInterruptSpecifiers` of the child item of the `I2C1` node. The display value is <5f ...>. I only need the first two digits to make up the hexadcimal APIC pin number: `0x5f`. According to the guide, if the pin number is less than or equal to `0x2F`, then I can just go ahead and install the kexts, but as you can see, this is not the case.
+Next, I need to get the **hexadcimal APIC pin number** of the touchpad. To to that, I copy `VoodooI2C.kext` to `CLOVER/kexts/Other`, reboot, open IORegistryExplorer, search for `I2C1` (from the BIOS name) and check the `IOInterruptSpecifiers` of the child item of the `I2C1` node. The display value is <5f ...>. I only need the first two digits to make up the hexadcimal APIC pin number: `0x5f`. According to the guide, if the pin number is less than or equal to `0x2F`, then I can just go ahead and install the kexts, but as you can see, this is not the case.
 
 I also need to make sure that my I2C Serial Bus `Name` is correctly labelled, so I go to the scope `_SB.PCI0.I2C1` in my DSDT to check and see this:
 
