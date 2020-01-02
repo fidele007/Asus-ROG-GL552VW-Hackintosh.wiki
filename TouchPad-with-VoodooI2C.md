@@ -6,7 +6,7 @@ According to the guide, you need to apply three pre-made patches under *_VoodooI
 * \[Controllers\] I2C Controllers \[SKL\]
 * \[GPIO\] GPIO Controller Enable \[SKL+\]
 
-My Windows patch looks likes this :
+I have already applied RehabMan's patch `[sys] OS Check Fix (Windows 8)`, so my Windows patch looks likes this :
 
 ```asl
 If(LOr(_OSI("Darwin"),_OSI("Windows 2012")))
@@ -15,7 +15,11 @@ If(LOr(_OSI("Darwin"),_OSI("Windows 2012")))
 }
 ```
 
-Unfortunately, that is not enough because you also need to manually do [GPIO pinning](https://voodooi2c.github.io/#GPIO%20Pinning/GPIO%20Pinning).
+Your mileage may vary.
+
+---
+
+However, that is not enough because you also need to manually do [GPIO pinning](https://voodooi2c.github.io/#GPIO%20Pinning/GPIO%20Pinning).
 
 First, I looked for the BIOS name of the touchpad in Windows Device Manager where my touchpad is working correctly, and it is `\_SB.PCI0.I2C1.ETPD`.
 
